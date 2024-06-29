@@ -1,7 +1,6 @@
 Welcome to the Apache_hadoop wiki!
 
-**Hadoop single node**
- **For Word count**
+**Hadoop single node For Word count**
 
 1. Open terminal
 2. Download the hadoop binary zip file using wget or curl command for 
